@@ -12,7 +12,7 @@ single header libraries for C/C++
     - build
 
 ### API 
-##### Basic
+##### [Basic](https://github.com/MizukiSonoko/Cappuccino/wiki/API_Basic)
 * Cappuccino(int argc, char *argv[])  
 * document_root(const string& path)  
 * static_directory(const string& directory_name)  
