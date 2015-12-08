@@ -7,9 +7,8 @@ single header libraries for C/C++
 ### Usage Guide
 * Environments
     - setup
-* Quick start
-    - clone
-    - build
+* [Quick start](https://github.com/MizukiSonoko/Cappuccino/wiki/Usage-Guide)
+    - clone & build
 
 ### API 
 ##### [Basic](https://github.com/MizukiSonoko/Cappuccino/wiki/API_Basic)
